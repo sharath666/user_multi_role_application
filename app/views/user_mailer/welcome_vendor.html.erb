@@ -1,0 +1,15 @@
+<h2>Hello <%= @user.name %>,</h2>
+
+<p>You have been added as a Vendor to our system.</p>
+
+<p>Your login credentials:</p>
+<ul>
+  <li>Email: <%= @user.email %></li>
+  <li>Password: <%= @password %></li>
+</ul>
+
+<p>You can log in using the link below:</p>
+
+<p><%= link_to 'Vendor Login', vendor_login_url %></p>
+
+<p>It is recommended that you change your password after logging in.</p>

@@ -1,0 +1,17 @@
+User.all
+exit
+u = User.last
+u
+u.delete
+User.last
+User.last.delete
+User.last.delete
+User.last
+User.all
+exit
+User.last
+User.last.delete
+exit
+User.all
+User.all
+exit
